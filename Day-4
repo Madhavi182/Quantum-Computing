@@ -1,0 +1,66 @@
+Quantum Computing – Theory Notes
+1. Qubit (Quantum Bit)
+A qubit is the basic unit of information in quantum computing. It is the quantum version of a classical bit.
+
+In classical computing, a bit can have only one value at a time, either 0 or 1. But in quantum computing, a qubit can exist in a combination of both 0 and 1 states.
+
+Characteristics of Qubit:
+1. It is the basic building block of quantum computers.
+2. It can represent quantum information.
+3. It follows the principles of quantum mechanics.
+4. It can exist in superposition.
+5. When measured, it produces either 0 or 1.
+Applications:
+- Quantum computing
+- Quantum communication
+- Quantum cryptography
+- Quantum simulation
+2. Superposition
+Superposition is a fundamental principle of quantum mechanics in which a quantum system can exist in a combination of multiple states at the same time.
+
+In classical computing, a bit can be either 0 or 1. However, in quantum computing, a qubit can exist in a combination of both 0 and 1 until measurement.
+
+Characteristics of Superposition:
+1. A qubit can exist in multiple possible states simultaneously.
+2. It allows quantum computers to process quantum information in ways that classical computers cannot.
+3. When measurement takes place, the qubit collapses into one definite state.
+4. The probability of each measurement outcome depends on the quantum state.
+5. It is an important principle used in quantum algorithms.
+Example:
+
+A spinning coin is often used as an analogy. While spinning, it represents the possibility of heads or tails. When it stops, we observe one result.
+
+Applications:
+- Quantum algorithms
+- Quantum simulations
+- Quantum computing
+- Quantum optimization
+3. Entanglement
+Quantum entanglement is a physical phenomenon in which two or more qubits become connected in such a way that their quantum states are correlated, even when they are separated by large distances.
+
+When two qubits are entangled, measuring one qubit provides information about the other qubit.
+
+Characteristics of Entanglement:
+1. It involves two or more qubits.
+2. Entangled qubits have correlated measurement outcomes.
+3. The correlation can exist even when the qubits are separated by large distances.
+4. Measuring one qubit helps determine the possible measurement outcome of the other.
+5. Entanglement is an important resource in quantum computing.
+Example:
+
+Consider two entangled particles. If one particle is measured and found in a particular state, the result of measuring the other particle is correlated with it.
+
+Applications:
+- Quantum teleportation
+- Quantum cryptography
+- Quantum communication
+- Quantum computing
+4. Differences Between Qubit, Superposition and Entanglement
+Qubit	Superposition	Entanglement
+Basic unit of quantum information.	Combination of quantum states.	Correlation between quantum systems.
+Can represent 0 and 1 states.	A qubit can exist in a combination of 0 and 1.	Two or more qubits share a connected quantum state.
+Used to store quantum information.	Helps enable quantum interference.	Enables strong quantum correlations.
+Fundamental unit.	Quantum principle.	Quantum phenomenon.
+5. Conclusion
+Qubit, superposition, and entanglement are the three fundamental concepts of quantum computing. A qubit stores quantum information, superposition allows a qubit to exist in a combination of states, and entanglement creates correlations between multiple qubits. Together, these concepts form the foundation of quantum computing.
+Is this conversation helpful so far?
