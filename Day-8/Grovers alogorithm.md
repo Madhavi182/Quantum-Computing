@@ -50,24 +50,30 @@ There are five main steps.
 Step 1: Initialize Qubits
 Start with two qubits.
 Initially, both qubits are in state 0.
+
 Step 2: Apply Hadamard Gates
 Apply H gates to both qubits.
 Now we get four possible states:
 This is called superposition.
+
 Step 3: Apply Oracle
 Assume our target state is |11⟩.
 The oracle changes the phase of |11⟩.
 Now the target state is marked.
+
 Step 4: Apply Diffusion Operator
 The diffusion operator amplifies the target state's amplitude.
 After applying diffusion, the state becomes:
 For this particular two-qubit example, one Grover iteration gives the target with 100% probability.
+
 Step 5: Measurement
 Measure both qubits.
 Output:
 We successfully found the target!
-5. Complete Workflow
+
+6. Complete Workflow
 Remember this workflow for exams and presentations.
+
        Start
          |
          v
@@ -99,7 +105,7 @@ Remember this workflow for exams and presentations.
          |
          v
         End
-6. Practical Example
+8. Practical Example
 Scenario: Finding a hidden password
 Imagine four possible passwords:
 Password
@@ -121,25 +127,25 @@ Diffusion operator increases its probability.
 Measure the qubits.
 Get 11 as the answer.
 This is a simple example of quantum searching.
-7. Applications of Grover's Algorithm
+9. Applications of Grover's Algorithm
 Database searching – Finding a particular record.
 Password searching – Searching possible password combinations.
 Optimization – Finding good solutions to search problems.
 Cryptography – Providing a quantum speedup against some symmetric-key search problems.
 Artificial Intelligence – Speeding up certain search subroutines in suitable quantum algorithms.
-8. Advantages
+10. Advantages
 Faster searching in unstructured databases.
 Reduces search complexity from O(N) to O(√N).
 Uses quantum superposition.
 Uses amplitude amplification.
 Can be applied to different search problems.
-9. Disadvantages
+11. Disadvantages
 Requires quantum hardware.
 Quantum noise can affect results.
 Oracle design can be difficult.
 It does not provide an exponential speedup.
 The number of iterations must be chosen appropriately.
-10. How to Remember Grover's Algorithm
+12. How to Remember Grover's Algorithm
 Remember these five words:
 Step
 Keyword
