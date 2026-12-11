@@ -71,40 +71,7 @@ Measure both qubits.
 Output:
 We successfully found the target!
 
-6. Complete Workflow
-Remember this workflow for exams and presentations.
 
-       Start
-         |
-         v
-   Initialize Qubits
-         |
-         v
-   Apply Hadamard Gates
-         |
-         v
-     Superposition
-         |
-         v
-     Apply Oracle
-         |
-         v
-   Mark Target State
-         |
-         v
-  Apply Diffusion Operator
-         |
-         v
-  Amplify Target Amplitude
-         |
-         v
-      Measurement
-         |
-         v
-    Get Target State
-         |
-         v
-        End
 8. Practical Example
 Scenario: Finding a hidden password
 Imagine four possible passwords:
