@@ -1,6 +1,6 @@
 
 Grover's Algorithm in Quantum Computing
-1. Introduction
+ Introduction:
 Grover's Algorithm is a quantum search algorithm used to search for a particular item in an unsorted database.
 It was developed by Lov Grover in 1996.
 It searches for a target item.
@@ -9,6 +9,8 @@ It increases the probability of finding the correct answer.
 It is faster than classical search for large unstructured search problems.
 Classical search: May require checking N items.
 Quantum search: Requires approximately √N queries.
+
+
 2. Real-time Example
 Imagine you have 1000 students in a college, and you want to find one student with a particular ID.
 Classical computer:
@@ -19,7 +21,8 @@ Uses Grover's Algorithm.
 Searches in approximately √1000 ≈ 32 oracle queries.
 So, it can find the target using significantly fewer queries.
 Note: These are oracle-query counts, not guaranteed execution times.
-3. Main Concepts Used in Grover's Algorithm
+
+4. Main Concepts Used in Grover's Algorithm
 There are four important concepts.
 1. Superposition
 A qubit can represent a combination of 0 and 1.
